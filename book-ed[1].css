@@ -1,0 +1,34 @@
+#app .masthead, #app .sync-bar { gap: 12px; flex-wrap: wrap; }
+#app .sync-bar .right { flex-wrap: wrap; }
+#app .toolbar .btn, #app .sync-bar .btn, #app .masthead .btn { min-height: 42px; }
+#app .search-input { min-height: 42px; font-size: 16px; }
+#app .capsule { border-radius: 12px; min-height: 44px; align-items: flex-start; padding: 10px 12px; }
+#app .capsule-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.bookmark-content { min-width: 0; flex: 1; }
+#app .capsule a { display: block; font-weight: 600; }
+#app .capsule .fav { margin-top: 3px; }
+#app .capsule .more-btn { min-width: 32px; min-height: 28px; margin: -4px -5px -4px 0; }
+.bookmark-description { margin-top: 4px; color: #5b5f66; overflow-wrap: anywhere; }
+.bookmark-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 7px; }
+.bookmark-tags span { background: #e3ece9; color: #20554c; border-radius: 4px; padding: 2px 6px; overflow-wrap: anywhere; min-width: 0; }
+#app .context-menu { max-height: 65dvh; overflow: auto; }
+.editor { width: min(520px, calc(100% - 24px)); max-height: calc(100% - 24px); max-height: calc(100dvh - 24px); overflow: auto; border: 1px solid #d8d4c6; border-radius: 12px; padding: clamp(16px, 5vw, 28px); background: #f8f6ef; color: #23262b; }
+.editor::backdrop { background: #23262b88; }
+.editor h2 { font-size: 1.65rem; margin: 0 0 14px; }
+.editor label { display: grid; gap: 4px; font-weight: 600; min-width: 0; }
+.editor label span { color: #5b5f66; font-weight: 400; }
+.editor input, .editor textarea { width: 100%; border: 1px solid #aca89d; border-radius: 6px; padding: 8px 10px; font: inherit; font-size: 16px; background: #fffdf7; color: #23262b; }
+.editor input { min-height: 42px; }
+.editor textarea { resize: vertical; }
+.editor :focus-visible { outline: 2px solid #2f6e63; outline-offset: 2px; }
+.bookmark-form { display: grid; gap: 12px; }
+.editor-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.editor-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.editor-actions .btn { min-height: 42px; }
+.cloud-feedback { color: #2f6e63; }
+@media (max-width: 480px) {
+  #app { padding: 18px 12px 36px; }
+  #app .toolbar .search-input { flex-basis: 100%; }
+  #app .sync-bar { align-items: flex-start; }
+  .editor-pair { grid-template-columns: 1fr; }
+}
